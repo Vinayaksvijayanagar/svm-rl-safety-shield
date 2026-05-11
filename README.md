@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ SVM RL Safety Shield
+# SVM RL Safety Shield
 
 ### SVM-based External Safety Layer for Reinforcement Learning Agents
 
@@ -18,7 +18,7 @@ before they reach the environment.
 
 </div>
 
-## 🚀 Overview
+##  Overview
 
 This project introduces an **external SVM-based safety shield** that sits between any RL agent and the environment.
 
@@ -28,9 +28,9 @@ RL Agent → SVM Shield → Environment
 
 The shield intercepts dangerous actions before execution and can:
 
-- ✅ Allow safe actions
-- ❌ Block unsafe actions
-- ⚠️ Apply soft penalties based on decision boundary distance
+-  Allow safe actions
+-  Block unsafe actions
+-  Apply soft penalties based on decision boundary distance
 
 Unlike traditional Safe RL approaches, this method:
 
@@ -42,15 +42,15 @@ Unlike traditional Safe RL approaches, this method:
 
 ---
 
-## ✨ Features
+##  Features
 
-- 🔒 External action filtering
-- 🧠 One-Class SVM bootstrap
-- 📈 Online incremental retraining
-- ⚡ Soft safety penalties
-- 🧩 Plug-and-play architecture
-- 🎯 Gym/Gymnasium wrapper support
-- 🤖 Compatible with PPO, SAC, DQN, TD3, A2C
+-  External action filtering
+-  One-Class SVM bootstrap
+-  Online incremental retraining
+-  Soft safety penalties
+-  Plug-and-play architecture
+-  Gym/Gymnasium wrapper support
+-  Compatible with PPO, SAC, DQN, TD3, A2C
 
 ---
 
@@ -83,7 +83,7 @@ pip install numpy scikit-learn gymnasium
 
 ---
 
-## ▶️ Run Demo
+##  Run Demo
 
 ```bash
 python svm_rl_safety_shield.py
@@ -91,7 +91,7 @@ python svm_rl_safety_shield.py
 
 ---
 
-## 🧪 Example Output
+##  Example Output
 
 ```text
 =======================================================
@@ -112,7 +112,7 @@ Borderline state          → BLOCKED
 
 ---
 
-## 🧠 Core Concept
+##  Core Concept
 
 The shield learns:
 
@@ -129,7 +129,7 @@ Unsafe actions are:
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```text
 ┌─────────────┐
@@ -149,7 +149,7 @@ Unsafe actions are:
 
 ---
 
-## 📚 Tech Stack
+##  Tech Stack
 
 | Technology | Usage |
 |------------|-------|
@@ -160,7 +160,7 @@ Unsafe actions are:
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Deep Kernel Learning
 - GPU Acceleration
@@ -171,7 +171,7 @@ Unsafe actions are:
 
 ---
 
-## 📖 Research Motivation
+##  Research Motivation
 
 Most safe RL systems:
 - depend on constrained MDPs
@@ -182,25 +182,17 @@ This project explores a lightweight external safety interceptor that generalizes
 
 ---
 
-## 👨‍💻 Author
 
-**Vinayak Vijayanagar**
-
-- GitHub: https://github.com/your-username
-- LinkedIn: https://linkedin.com/in/your-profile
-
----
-
-## ⭐ Support
+## Support
 
 If you found this project useful:
 
-🌟 Star the repository  
-🍴 Fork the project  
-🧠 Explore safe reinforcement learning research
+ Star the repository  
+ Fork the project  
+ Explore safe reinforcement learning research
 
 ---
 
-## 📜 License
+##  License
 
 MIT License
